@@ -12,3 +12,11 @@ I truly enjoy tackling algorithmic challenges; not just for the answers, but for
 It’s part of how I keep my curiosity alive and continue to grow as a developer.
 
 ---
+
+## 📂 Structure
+So far, I’ve added a few problems like:
+- [Two Sum](https://github.com/parinexus/Algorithms/tree/main/twoSum)
+- [Add Two Numbers](https://github.com/parinexus/Algorithms/tree/main/addTwoNumbers)
+- [Longest Substring Without Repeating Characters](https://github.com/parinexus/Algorithms/tree/main/longestSubstringWithoutRepeatingCharacters)
+
+More problems will be added over time; this is an ongoing learning project that I update whenever I have free time and new ideas to explore.
